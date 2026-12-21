@@ -406,100 +406,100 @@ See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.g
 :::{table} Euclid DR1 HATS catalogs
 :label: table-dr1-hats-catalogs
 
-| Catalog | Rows |
-| --- | ---: |
-| `euclid_dr1_sir_combined_spectra` | 309,078,775 |
-| `euclid_dr1_mer_catalogue_deep_mode` | 4,719,299 |
-| `euclid_dr1_mer_catalogue_deep_mode_photometry` | 3,493,331 |
-| `euclid_dr1_mer_catalogue_deep_survey` | 51,820,952 |
-| `euclid_dr1_mer_catalogue_deep_survey_photometry` | 26,008,743 |
-| `euclid_dr1_mer_catalogue_deep_visits` | 252,948,682 |
-| `euclid_dr1_mer_catalogue_wide_mode` | 58,488,372 |
-| `euclid_dr1_mer_catalogue_wide_survey` | 888,152,165 |
-| `euclid_dr1_mer_cutouts_deep_mode` | 4,719,299 |
-| `euclid_dr1_mer_cutouts_deep_survey` | 51,820,952 |
-| `euclid_dr1_mer_cutouts_deep_visits` | 252,948,682 |
-| `euclid_dr1_mer_cutouts_wide_mode` | 58,488,372 |
-| `euclid_dr1_mer_cutouts_wide_survey` | 888,152,165 |
-| `euclid_dr1_mer_morphology_deep_mode` | 4,719,299 |
-| `euclid_dr1_mer_morphology_deep_survey` | 51,820,952 |
-| `euclid_dr1_mer_morphology_deep_visits` | 252,948,682 |
-| `euclid_dr1_mer_morphology_wide_mode` | 58,488,372 |
-| `euclid_dr1_mer_morphology_wide_survey` | 888,152,165 |
-| `euclid_dr1_phz_classification_deep_mode` | 37,975,552 |
-| `euclid_dr1_phz_classification_deep_survey` | 51,550,740 |
-| `euclid_dr1_phz_classification_deep_visits` | 246,130,852 |
-| `euclid_dr1_phz_classification_wide` | 847,313,811 |
-| `euclid_dr1_phz_galaxy_sed_deep_visits` | 246,045,322 |
-| `euclid_dr1_phz_galaxy_sed_wide` | 846,826,349 |
-| `euclid_dr1_phz_nir_physical_parameters_deep_mode` | 5,334,167 |
-| `euclid_dr1_phz_nir_physical_parameters_deep_survey` | 6,415,078 |
-| `euclid_dr1_phz_nir_physical_parameters_deep_visits` | 57,495,611 |
-| `euclid_dr1_phz_nir_physical_parameters_wide` | 187,662,926 |
-| `euclid_dr1_phz_photo_z_deep_mode` | 37,975,552 |
-| `euclid_dr1_phz_photo_z_deep_survey` | 51,550,740 |
-| `euclid_dr1_phz_photo_z_deep_visits` | 246,130,852 |
-| `euclid_dr1_phz_photo_z_wide` | 847,313,811 |
-| `euclid_dr1_phz_physical_parameters_deep_mode` | 37,975,552 |
-| `euclid_dr1_phz_physical_parameters_deep_survey` | 51,550,740 |
-| `euclid_dr1_phz_physical_parameters_deep_visits` | 246,130,852 |
-| `euclid_dr1_phz_physical_parameters_wide` | 847,313,811 |
-| `euclid_dr1_phz_qso_physical_parameters_deep_mode` | 5,586,623 |
-| `euclid_dr1_phz_qso_physical_parameters_deep_survey` | 6,154,637 |
-| `euclid_dr1_phz_qso_physical_parameters_deep_visits` | 32,975,535 |
-| `euclid_dr1_phz_qso_physical_parameters_wide` | 116,564,738 |
-| `euclid_dr1_phz_star_sed_deep_visits` | 4,056,084 |
-| `euclid_dr1_phz_star_sed_wide` | 12,275,216 |
-| `euclid_dr1_phz_star_template_deep_mode` | 8,040,478 |
-| `euclid_dr1_phz_star_template_deep_survey` | 7,275,888 |
-| `euclid_dr1_phz_star_template_deep_visits` | 65,106,894 |
-| `euclid_dr1_phz_star_template_wide` | 189,466,498 |
-| `euclid_dr1_spectro_line_features_spe_atomic_indices_deep` | 402,756,480 |
-| `euclid_dr1_spectro_line_features_spe_atomic_indices_deep_visits` | 740,172,564 |
-| `euclid_dr1_spectro_line_features_spe_atomic_indices_wide` | 3,329,048,376 |
-| `euclid_dr1_spectro_line_features_spe_atomic_indices_wide_survey` | 3,033,760,428 |
-| `euclid_dr1_spectro_line_features_spe_continuum_features_deep` | 22,375,360 |
-| `euclid_dr1_spectro_line_features_spe_continuum_features_deep_visits` | 41,120,698 |
-| `euclid_dr1_spectro_line_features_spe_continuum_features_wide` | 184,947,132 |
-| `euclid_dr1_spectro_line_features_spe_continuum_features_wide_survey` | 168,542,246 |
-| `euclid_dr1_spectro_line_features_spe_line_features_deep` | 943,908,942 |
-| `euclid_dr1_spectro_line_features_spe_line_features_deep_visits` | 2,164,255,335 |
-| `euclid_dr1_spectro_line_features_spe_line_features_wide` | 10,275,874,115 |
-| `euclid_dr1_spectro_line_features_spe_line_features_wide_survey` | 9,524,030,381 |
-| `euclid_dr1_spectro_line_features_spe_molecular_indices_deep` | 67,126,080 |
-| `euclid_dr1_spectro_line_features_spe_molecular_indices_deep_visits` | 123,362,094 |
-| `euclid_dr1_spectro_line_features_spe_molecular_indices_wide` | 554,841,396 |
-| `euclid_dr1_spectro_line_features_spe_molecular_indices_wide_survey` | 505,626,738 |
-| `euclid_dr1_spectro_model_spe_galaxy_models_deep` | 36,936,097 |
-| `euclid_dr1_spectro_model_spe_galaxy_models_deep_visits` | 181,608,037 |
-| `euclid_dr1_spectro_model_spe_galaxy_models_wide` | 848,103,802 |
-| `euclid_dr1_spectro_model_spe_galaxy_models_wide_survey` | 800,701,396 |
-| `euclid_dr1_spectro_model_spe_qso_models_deep` | 36,082,862 |
-| `euclid_dr1_spectro_model_spe_qso_models_deep_visits` | 167,028,816 |
-| `euclid_dr1_spectro_model_spe_qso_models_wide` | 778,784,939 |
-| `euclid_dr1_spectro_model_spe_qso_models_wide_survey` | 735,094,834 |
-| `euclid_dr1_spectro_model_spe_star_models_deep` | 13,629,798 |
-| `euclid_dr1_spectro_model_spe_star_models_deep_visits` | 63,198,099 |
-| `euclid_dr1_spectro_model_spe_star_models_wide` | 293,768,741 |
-| `euclid_dr1_spectro_model_spe_star_models_wide_survey` | 277,559,167 |
-| `euclid_dr1_spectro_z_spe_classification_deep` | 7,456,278 |
-| `euclid_dr1_spectro_z_spe_classification_deep_visits` | 36,646,251 |
-| `euclid_dr1_spectro_z_spe_classification_wide` | 171,046,741 |
-| `euclid_dr1_spectro_z_spe_classification_wide_survey` | 161,471,115 |
-| `euclid_dr1_spectro_z_spe_galaxy_candidates_deep` | 36,910,593 |
-| `euclid_dr1_spectro_z_spe_galaxy_candidates_deep_visits` | 181,608,037 |
-| `euclid_dr1_spectro_z_spe_galaxy_candidates_wide` | 848,016,459 |
-| `euclid_dr1_spectro_z_spe_galaxy_candidates_wide_survey` | 800,614,053 |
-| `euclid_dr1_spectro_z_spe_qso_candidates_deep` | 36,063,712 |
-| `euclid_dr1_spectro_z_spe_qso_candidates_deep_visits` | 167,028,816 |
-| `euclid_dr1_spectro_z_spe_qso_candidates_wide` | 778,703,735 |
-| `euclid_dr1_spectro_z_spe_qso_candidates_wide_survey` | 735,013,630 |
-| `euclid_dr1_spectro_z_spe_quality_deep` | 51,930,919 |
-| `euclid_dr1_spectro_z_spe_quality_deep_visits` | 205,236,786 |
-| `euclid_dr1_spectro_z_spe_quality_wide` | 933,172,778 |
-| `euclid_dr1_spectro_z_spe_quality_wide_survey` | 875,837,267 |
-| `euclid_dr1_spectro_z_spe_star_candidates_deep` | 13,622,726 |
-| `euclid_dr1_spectro_z_spe_star_candidates_deep_visits` | 63,198,099 |
-| `euclid_dr1_spectro_z_spe_star_candidates_wide` | 293,737,969 |
-| `euclid_dr1_spectro_z_spe_star_candidates_wide_survey` | 277,528,395 |
+| Catalog | Rows | DOI |
+| --- | ---: | --- |
+| `euclid_dr1_sir_combined_spectra` | 309,078,775 | [10.26131/IRSA744](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA744) |
+| `euclid_dr1_mer_catalogue_deep_mode` | 4,719,299 | [10.26131/IRSA700](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA700) |
+| `euclid_dr1_mer_catalogue_deep_mode_photometry` | 3,493,331 | [10.26131/IRSA699](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA699) |
+| `euclid_dr1_mer_catalogue_deep_survey` | 51,820,952 | [10.26131/IRSA702](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA702) |
+| `euclid_dr1_mer_catalogue_deep_survey_photometry` | 26,008,743 | [10.26131/IRSA701](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA701) |
+| `euclid_dr1_mer_catalogue_deep_visits` | 252,948,682 | [10.26131/IRSA703](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA703) |
+| `euclid_dr1_mer_catalogue_wide_mode` | 58,488,372 | [10.26131/IRSA704](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA704) |
+| `euclid_dr1_mer_catalogue_wide_survey` | 888,152,165 | [10.26131/IRSA705](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA705) |
+| `euclid_dr1_mer_cutouts_deep_mode` | 4,719,299 | [10.26131/IRSA706](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA706) |
+| `euclid_dr1_mer_cutouts_deep_survey` | 51,820,952 | [10.26131/IRSA707](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA707) |
+| `euclid_dr1_mer_cutouts_deep_visits` | 252,948,682 | [10.26131/IRSA708](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA708) |
+| `euclid_dr1_mer_cutouts_wide_mode` | 58,488,372 | [10.26131/IRSA709](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA709) |
+| `euclid_dr1_mer_cutouts_wide_survey` | 888,152,165 | [10.26131/IRSA710](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA710) |
+| `euclid_dr1_mer_morphology_deep_mode` | 4,719,299 | [10.26131/IRSA711](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA711) |
+| `euclid_dr1_mer_morphology_deep_survey` | 51,820,952 | [10.26131/IRSA712](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA712) |
+| `euclid_dr1_mer_morphology_deep_visits` | 252,948,682 | [10.26131/IRSA713](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA713) |
+| `euclid_dr1_mer_morphology_wide_mode` | 58,488,372 | [10.26131/IRSA714](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA714) |
+| `euclid_dr1_mer_morphology_wide_survey` | 888,152,165 | [10.26131/IRSA715](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA715) |
+| `euclid_dr1_phz_classification_deep_mode` | 37,975,552 | [10.26131/IRSA716](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA716) |
+| `euclid_dr1_phz_classification_deep_survey` | 51,550,740 | [10.26131/IRSA717](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA717) |
+| `euclid_dr1_phz_classification_deep_visits` | 246,130,852 | [10.26131/IRSA718](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA718) |
+| `euclid_dr1_phz_classification_wide` | 847,313,811 | [10.26131/IRSA719](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA719) |
+| `euclid_dr1_phz_galaxy_sed_deep_visits` | 246,045,322 | [10.26131/IRSA720](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA720) |
+| `euclid_dr1_phz_galaxy_sed_wide` | 846,826,349 | [10.26131/IRSA721](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA721) |
+| `euclid_dr1_phz_nir_physical_parameters_deep_mode` | 5,334,167 | [10.26131/IRSA722](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA722) |
+| `euclid_dr1_phz_nir_physical_parameters_deep_survey` | 6,415,078 | [10.26131/IRSA723](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA723) |
+| `euclid_dr1_phz_nir_physical_parameters_deep_visits` | 57,495,611 | [10.26131/IRSA724](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA724) |
+| `euclid_dr1_phz_nir_physical_parameters_wide` | 187,662,926 | [10.26131/IRSA725](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA725) |
+| `euclid_dr1_phz_photo_z_deep_mode` | 37,975,552 | [10.26131/IRSA726](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA726) |
+| `euclid_dr1_phz_photo_z_deep_survey` | 51,550,740 | [10.26131/IRSA727](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA727) |
+| `euclid_dr1_phz_photo_z_deep_visits` | 246,130,852 | [10.26131/IRSA728](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA728) |
+| `euclid_dr1_phz_photo_z_wide` | 847,313,811 | [10.26131/IRSA729](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA729) |
+| `euclid_dr1_phz_physical_parameters_deep_mode` | 37,975,552 | [10.26131/IRSA730](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA730) |
+| `euclid_dr1_phz_physical_parameters_deep_survey` | 51,550,740 | [10.26131/IRSA731](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA731) |
+| `euclid_dr1_phz_physical_parameters_deep_visits` | 246,130,852 | [10.26131/IRSA732](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA732) |
+| `euclid_dr1_phz_physical_parameters_wide` | 847,313,811 | [10.26131/IRSA733](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA733) |
+| `euclid_dr1_phz_qso_physical_parameters_deep_mode` | 5,586,623 | [10.26131/IRSA734](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA734) |
+| `euclid_dr1_phz_qso_physical_parameters_deep_survey` | 6,154,637 | [10.26131/IRSA735](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA735) |
+| `euclid_dr1_phz_qso_physical_parameters_deep_visits` | 32,975,535 | [10.26131/IRSA736](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA736) |
+| `euclid_dr1_phz_qso_physical_parameters_wide` | 116,564,738 | [10.26131/IRSA737](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA737) |
+| `euclid_dr1_phz_star_sed_deep_visits` | 4,056,084 | [10.26131/IRSA738](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA738) |
+| `euclid_dr1_phz_star_sed_wide` | 12,275,216 | [10.26131/IRSA739](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA739) |
+| `euclid_dr1_phz_star_template_deep_mode` | 8,040,478 | [10.26131/IRSA740](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA740) |
+| `euclid_dr1_phz_star_template_deep_survey` | 7,275,888 | [10.26131/IRSA741](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA741) |
+| `euclid_dr1_phz_star_template_deep_visits` | 65,106,894 | [10.26131/IRSA742](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA742) |
+| `euclid_dr1_phz_star_template_wide` | 189,466,498 | [10.26131/IRSA743](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA743) |
+| `euclid_dr1_spectro_line_features_spe_atomic_indices_deep` | 402,756,480 | [10.26131/IRSA746](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA746) |
+| `euclid_dr1_spectro_line_features_spe_atomic_indices_deep_visits` | 740,172,564 | [10.26131/IRSA745](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA745) |
+| `euclid_dr1_spectro_line_features_spe_atomic_indices_wide` | 3,329,048,376 | [10.26131/IRSA748](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA748) |
+| `euclid_dr1_spectro_line_features_spe_atomic_indices_wide_survey` | 3,033,760,428 | [10.26131/IRSA747](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA747) |
+| `euclid_dr1_spectro_line_features_spe_continuum_features_deep` | 22,375,360 | [10.26131/IRSA750](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA750) |
+| `euclid_dr1_spectro_line_features_spe_continuum_features_deep_visits` | 41,120,698 | [10.26131/IRSA749](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA749) |
+| `euclid_dr1_spectro_line_features_spe_continuum_features_wide` | 184,947,132 | [10.26131/IRSA752](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA752) |
+| `euclid_dr1_spectro_line_features_spe_continuum_features_wide_survey` | 168,542,246 | [10.26131/IRSA751](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA751) |
+| `euclid_dr1_spectro_line_features_spe_line_features_deep` | 943,908,942 | [10.26131/IRSA754](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA754) |
+| `euclid_dr1_spectro_line_features_spe_line_features_deep_visits` | 2,164,255,335 | [10.26131/IRSA753](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA753) |
+| `euclid_dr1_spectro_line_features_spe_line_features_wide` | 10,275,874,115 | [10.26131/IRSA756](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA756) |
+| `euclid_dr1_spectro_line_features_spe_line_features_wide_survey` | 9,524,030,381 | [10.26131/IRSA755](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA755) |
+| `euclid_dr1_spectro_line_features_spe_molecular_indices_deep` | 67,126,080 | [10.26131/IRSA758](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA758) |
+| `euclid_dr1_spectro_line_features_spe_molecular_indices_deep_visits` | 123,362,094 | [10.26131/IRSA757](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA757) |
+| `euclid_dr1_spectro_line_features_spe_molecular_indices_wide` | 554,841,396 | [10.26131/IRSA760](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA760) |
+| `euclid_dr1_spectro_line_features_spe_molecular_indices_wide_survey` | 505,626,738 | [10.26131/IRSA759](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA759) |
+| `euclid_dr1_spectro_model_spe_galaxy_models_deep` | 36,936,097 | [10.26131/IRSA762](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA762) |
+| `euclid_dr1_spectro_model_spe_galaxy_models_deep_visits` | 181,608,037 | [10.26131/IRSA761](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA761) |
+| `euclid_dr1_spectro_model_spe_galaxy_models_wide` | 848,103,802 | [10.26131/IRSA764](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA764) |
+| `euclid_dr1_spectro_model_spe_galaxy_models_wide_survey` | 800,701,396 | [10.26131/IRSA763](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA763) |
+| `euclid_dr1_spectro_model_spe_qso_models_deep` | 36,082,862 | [10.26131/IRSA766](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA766) |
+| `euclid_dr1_spectro_model_spe_qso_models_deep_visits` | 167,028,816 | [10.26131/IRSA765](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA765) |
+| `euclid_dr1_spectro_model_spe_qso_models_wide` | 778,784,939 | [10.26131/IRSA768](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA768) |
+| `euclid_dr1_spectro_model_spe_qso_models_wide_survey` | 735,094,834 | [10.26131/IRSA767](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA767) |
+| `euclid_dr1_spectro_model_spe_star_models_deep` | 13,629,798 | [10.26131/IRSA770](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA770) |
+| `euclid_dr1_spectro_model_spe_star_models_deep_visits` | 63,198,099 | [10.26131/IRSA769](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA769) |
+| `euclid_dr1_spectro_model_spe_star_models_wide` | 293,768,741 | [10.26131/IRSA772](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA772) |
+| `euclid_dr1_spectro_model_spe_star_models_wide_survey` | 277,559,167 | [10.26131/IRSA771](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA771) |
+| `euclid_dr1_spectro_z_spe_classification_deep` | 7,456,278 | [10.26131/IRSA774](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA774) |
+| `euclid_dr1_spectro_z_spe_classification_deep_visits` | 36,646,251 | [10.26131/IRSA773](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA773) |
+| `euclid_dr1_spectro_z_spe_classification_wide` | 171,046,741 | [10.26131/IRSA776](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA776) |
+| `euclid_dr1_spectro_z_spe_classification_wide_survey` | 161,471,115 | [10.26131/IRSA775](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA775) |
+| `euclid_dr1_spectro_z_spe_galaxy_candidates_deep` | 36,910,593 | [10.26131/IRSA778](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA778) |
+| `euclid_dr1_spectro_z_spe_galaxy_candidates_deep_visits` | 181,608,037 | [10.26131/IRSA777](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA777) |
+| `euclid_dr1_spectro_z_spe_galaxy_candidates_wide` | 848,016,459 | [10.26131/IRSA780](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA780) |
+| `euclid_dr1_spectro_z_spe_galaxy_candidates_wide_survey` | 800,614,053 | [10.26131/IRSA779](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA779) |
+| `euclid_dr1_spectro_z_spe_qso_candidates_deep` | 36,063,712 | [10.26131/IRSA782](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA782) |
+| `euclid_dr1_spectro_z_spe_qso_candidates_deep_visits` | 167,028,816 | [10.26131/IRSA781](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA781) |
+| `euclid_dr1_spectro_z_spe_qso_candidates_wide` | 778,703,735 | [10.26131/IRSA784](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA784) |
+| `euclid_dr1_spectro_z_spe_qso_candidates_wide_survey` | 735,013,630 | [10.26131/IRSA783](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA783) |
+| `euclid_dr1_spectro_z_spe_quality_deep` | 51,930,919 | [10.26131/IRSA786](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA786) |
+| `euclid_dr1_spectro_z_spe_quality_deep_visits` | 205,236,786 | [10.26131/IRSA785](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA785) |
+| `euclid_dr1_spectro_z_spe_quality_wide` | 933,172,778 | [10.26131/IRSA788](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA788) |
+| `euclid_dr1_spectro_z_spe_quality_wide_survey` | 875,837,267 | [10.26131/IRSA787](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA787) |
+| `euclid_dr1_spectro_z_spe_star_candidates_deep` | 13,622,726 | [10.26131/IRSA790](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA790) |
+| `euclid_dr1_spectro_z_spe_star_candidates_deep_visits` | 63,198,099 | [10.26131/IRSA789](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA789) |
+| `euclid_dr1_spectro_z_spe_star_candidates_wide` | 293,737,969 | [10.26131/IRSA792](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA792) |
+| `euclid_dr1_spectro_z_spe_star_candidates_wide_survey` | 277,528,395 | [10.26131/IRSA791](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA791) |
 :::
