@@ -400,6 +400,7 @@ See the [IRSA Cloud Data Access page](https://irsa.ipac.caltech.edu/cloud_access
 
 For DR1, IRSA is making HATS catalogs available incrementally.
 The table below lists the DR1 HATS catalogs currently available.
+See [](#hats-new-catalogs) for the newest DR1 HATS catalogs.
 For Q1, IRSA created a merged objects catalog by joining information from the MER, PHZ, and SPE catalogs using the MER Object ID.
 See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.github.io/irsa-tutorials/euclid) for details about these products.
 
@@ -503,3 +504,14 @@ See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.g
 | `euclid_dr1_spectro_z_spe_star_candidates_wide` | 293,737,969 | [10.26131/IRSA792](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA792) |
 | `euclid_dr1_spectro_z_spe_star_candidates_wide_survey` | 277,528,395 | [10.26131/IRSA791](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA791) |
 :::
+
+(hats-new-catalogs)=
+#### New DR1 HATS Catalogs
+
+In addition to the catalogs listed in [](#table-dr1-hats-catalogs), IRSA has released the following DR1 HATS catalogs:
+
+- **SIR combined spectra, version 2** (`euclid_dr1_sir_combined_spectra_v2`): a new version of the `euclid_dr1_sir_combined_spectra` catalog, with the same 309,078,775 spectra, corrected units for `signal` and `var`, and new columns that locate each spectrum in its FITS file.
+  Version 1 remains available; we recommend version 2 for new work.
+- **Merged objects, Deep Survey** (`euclid_dr1_merged_objects_deep_survey`): one row for each object in the Deep Survey MER catalog (51,820,952 rows), joining the Deep Survey MER, PHZ, SPE, and SIR catalogs using the MER Object ID, as for the Q1 merged objects catalog.
+
+See the [Euclid DR1 HATS Catalogs: Introduction](https://caltech-ipac.github.io/irsa-tutorials/euclid-dr1-hats-intro/) tutorial for the contents of these catalogs and how to use them.
