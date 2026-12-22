@@ -400,7 +400,7 @@ See the [IRSA Cloud Data Access page](https://irsa.ipac.caltech.edu/cloud_access
 
 For DR1, IRSA is making HATS catalogs available incrementally.
 The table below lists the DR1 HATS catalogs currently available.
-See [](#hats-new-catalogs) for the newest DR1 HATS catalogs.
+If you use `euclid_dr1_sir_combined_spectra`, we recommend switching to its version 2, which corrects the units of the spectra; see [](#hats-new-catalogs), which also describes the new DR1 merged objects catalog.
 For Q1, IRSA created a merged objects catalog by joining information from the MER, PHZ, and SPE catalogs using the MER Object ID.
 See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.github.io/irsa-tutorials/euclid) for details about these products.
 
