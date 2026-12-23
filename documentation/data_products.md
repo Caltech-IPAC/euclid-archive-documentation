@@ -510,8 +510,12 @@ See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.g
 
 In addition to the catalogs listed in [](#table-dr1-hats-catalogs), IRSA has released the following DR1 HATS catalogs:
 
-- **SIR combined spectra, version 2** (`euclid_dr1_sir_combined_spectra_v2`): a new version of the `euclid_dr1_sir_combined_spectra` catalog, with the same 309,078,775 spectra, corrected units for `signal` and `var`, and new columns that locate each spectrum in its FITS file.
+- **SIR combined spectra, version 2** (`euclid_dr1_sir_combined_spectra_v2`): a new version of the `euclid_dr1_sir_combined_spectra` catalog, with the same 309,078,775 spectra.
   Version 1 remains available; we recommend version 2 for new work.
+  Version 2 differs from version 1 in three ways:
+  - The units of `signal` and `var` in the column metadata include the factors by which the values are scaled (`10**-16 erg/s/cm2/Angstrom` for `signal`), following the [SIR combined spectra data product](https://euclid.esac.esa.int/dr/dr1/dpdd/sirdpd/dpcards/sir_combinedspectra.html). In version 1, the unit metadata omits these factors.
+  - Two new columns, `access_url` and `hdu`, give the FITS file that each spectrum comes from and the HDU of its combined spectrum.
+  - Every column has a Unified Content Descriptor (UCD) in its metadata.
 - **Merged objects, Deep Survey** (`euclid_dr1_merged_objects_deep_survey`): one row for each object in the Deep Survey MER catalog (51,820,952 rows), joining the Deep Survey MER, PHZ, SPE, and SIR catalogs using the MER Object ID, as for the Q1 merged objects catalog.
 
 See the [Euclid DR1 HATS Catalogs: Introduction](https://caltech-ipac.github.io/irsa-tutorials/euclid-dr1-hats-intro/) tutorial for the contents of these catalogs and how to use them.
