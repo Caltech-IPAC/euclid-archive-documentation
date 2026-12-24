@@ -517,8 +517,9 @@ IRSA has released the following new DR1 HATS catalogs, also listed in [](#table-
   Version 1 remains available; we recommend version 2 for new work.
   If you use `euclid_dr1_sir_combined_spectra`, we recommend switching to version 2, which corrects the units of the spectra.
   Version 2 differs from version 1 in three ways:
-  - The units of `signal` and `var` in the column metadata include the factors by which the values are scaled (`10**-16 erg/s/cm2/Angstrom` for `signal`), following the [SIR combined spectra data product](https://euclid.esac.esa.int/dr/dr1/dpdd/sirdpd/dpcards/sir_combinedspectra.html). In version 1, the unit metadata omits these factors.
   - Two new columns, `access_url` and `hdu`, give the FITS file that each spectrum comes from and the HDU of its combined spectrum.
+    This is useful for finding the dither-extracted spectra, which are not in the HATS catalog, that were used to create the 1D combined spectra that are in the HATS catalog.
+  - The units of `signal` and `var` in the column metadata include the scale factors (`10**-16 erg/s/cm2/Angstrom` and `10**-32 erg2/s2/cm4/Angstrom2` respectively).
   - Every column has a Unified Content Descriptor (UCD) in its metadata.
 - **Merged objects, Deep Survey** (`euclid_dr1_merged_objects_deep_survey`): one row for each object in the Deep Survey MER catalog (51,820,952 rows), joining the Deep Survey MER, PHZ, SPE, and SIR catalogs using the MER Object ID, as for the Q1 merged objects catalog.
 
