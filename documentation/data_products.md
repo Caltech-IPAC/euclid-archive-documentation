@@ -408,7 +408,7 @@ See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.g
 
 | Catalog | Rows | DOI |
 | --- | ---: | --- |
-| `euclid_dr1_merged_objects_deep_survey` | 51,820,952 | |
+| `euclid_dr1_merged_objects_deep_survey` [\*](#hats-new-catalogs) | 51,820,952 | |
 | `euclid_dr1_sir_combined_spectra_v2` [\*](#hats-new-catalogs) | 309,078,775 | |
 | `euclid_dr1_sir_combined_spectra` | 309,078,775 | [10.26131/IRSA744](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA744) |
 | `euclid_dr1_mer_catalogue_deep_mode` | 4,719,299 | [10.26131/IRSA700](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA700) |
