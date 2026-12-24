@@ -400,7 +400,6 @@ See the [IRSA Cloud Data Access page](https://irsa.ipac.caltech.edu/cloud_access
 
 For DR1, IRSA is making HATS catalogs available incrementally.
 The table below lists the DR1 HATS catalogs currently available.
-If you use `euclid_dr1_sir_combined_spectra`, we recommend switching to its version 2, which corrects the units of the spectra; see [](#hats-new-catalogs), which also describes the new DR1 merged objects catalog.
 For Q1, IRSA created a merged objects catalog by joining information from the MER, PHZ, and SPE catalogs using the MER Object ID.
 See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.github.io/irsa-tutorials/euclid) for details about these products.
 
@@ -409,6 +408,8 @@ See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.g
 
 | Catalog | Rows | DOI |
 | --- | ---: | --- |
+| `euclid_dr1_merged_objects_deep_survey` | 51,820,952 | |
+| `euclid_dr1_sir_combined_spectra_v2` [\*](#hats-new-catalogs) | 309,078,775 | |
 | `euclid_dr1_sir_combined_spectra` | 309,078,775 | [10.26131/IRSA744](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA744) |
 | `euclid_dr1_mer_catalogue_deep_mode` | 4,719,299 | [10.26131/IRSA700](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA700) |
 | `euclid_dr1_mer_catalogue_deep_mode_photometry` | 3,493,331 | [10.26131/IRSA699](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA699) |
@@ -505,13 +506,16 @@ See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.g
 | `euclid_dr1_spectro_z_spe_star_candidates_wide_survey` | 277,528,395 | [10.26131/IRSA791](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA791) |
 :::
 
+\* See [](#hats-new-catalogs) for how version 2 differs from `euclid_dr1_sir_combined_spectra`.
+
 (hats-new-catalogs)=
 #### New DR1 HATS Catalogs
 
-In addition to the catalogs listed in [](#table-dr1-hats-catalogs), IRSA has released the following DR1 HATS catalogs:
+IRSA has released the following new DR1 HATS catalogs, also listed in [](#table-dr1-hats-catalogs):
 
 - **SIR combined spectra, version 2** (`euclid_dr1_sir_combined_spectra_v2`): a new version of the `euclid_dr1_sir_combined_spectra` catalog, with the same 309,078,775 spectra.
   Version 1 remains available; we recommend version 2 for new work.
+  If you use `euclid_dr1_sir_combined_spectra`, we recommend switching to version 2, which corrects the units of the spectra.
   Version 2 differs from version 1 in three ways:
   - The units of `signal` and `var` in the column metadata include the factors by which the values are scaled (`10**-16 erg/s/cm2/Angstrom` for `signal`), following the [SIR combined spectra data product](https://euclid.esac.esa.int/dr/dr1/dpdd/sirdpd/dpcards/sir_combinedspectra.html). In version 1, the unit metadata omits these factors.
   - Two new columns, `access_url` and `hdu`, give the FITS file that each spectrum comes from and the HDU of its combined spectrum.
