@@ -507,15 +507,15 @@ See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.g
 :::
 
 (hats-catalog-details)=
-`euclid_dr1_merged_objects_deep_survey`
-: Merged Objects Deep Survey contains data from all of the individual Deep Survey catalogs and 1D combined spectra merged into a single HATS catalog with one row per object.
+Merged Objects Deep Survey
+: `euclid_dr1_merged_objects_deep_survey` contains data from all of the individual Deep Survey catalogs and 1D combined spectra merged into a single HATS catalog with one row per object.
 
-`euclid_dr1_sir_combined_spectra_v2`
-: SIR combined spectra version 2 is a new version of the `euclid_dr1_sir_combined_spectra` catalog, with the same 309,078,775 spectra.
+SIR Combined Spectra v2
+: `euclid_dr1_sir_combined_spectra_v2` is a new version of the `euclid_dr1_sir_combined_spectra` catalog, with the same 309,078,775 spectra.
   Version 1 remains available; we recommend version 2 for new work.
-  If you use `euclid_dr1_sir_combined_spectra`, we recommend switching to version 2, which corrects the units of the spectra.
+  If you use `euclid_dr1_sir_combined_spectra`, we recommend switching to version 2.
   Version 2 differs from version 1 in three ways:
-  
+
   - Two new columns, `access_url` and `hdu`, give the FITS file that each spectrum comes from and the HDU of its combined spectrum.
     This is useful for finding the dither-extracted spectra, which are not in the HATS catalog, that were used to create the 1D combined spectra that are in the HATS catalog.
   - The units of `signal` and `var` in the column metadata include the scale factors (`10**-16 erg/s/cm2/Angstrom` and `10**-32 erg2/s2/cm4/Angstrom2` respectively).
