@@ -408,6 +408,8 @@ See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.g
 
 | Catalog | Rows | DOI |
 | --- | ---: | --- |
+| `euclid_dr1_merged_objects_deep_survey` [\*](#hats-catalog-details) | 51,820,952 | |
+| `euclid_dr1_sir_combined_spectra_v2` [\*](#hats-catalog-details) | 309,078,775 | |
 | `euclid_dr1_sir_combined_spectra` | 309,078,775 | [10.26131/IRSA744](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA744) |
 | `euclid_dr1_mer_catalogue_deep_mode` | 4,719,299 | [10.26131/IRSA700](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA700) |
 | `euclid_dr1_mer_catalogue_deep_mode_photometry` | 3,493,331 | [10.26131/IRSA699](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA699) |
@@ -503,3 +505,18 @@ See the HATS tutorials found in [IRSA's Euclid notebooks](https://caltech-ipac.g
 | `euclid_dr1_spectro_z_spe_star_candidates_wide` | 293,737,969 | [10.26131/IRSA792](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA792) |
 | `euclid_dr1_spectro_z_spe_star_candidates_wide_survey` | 277,528,395 | [10.26131/IRSA791](https://www.ipac.caltech.edu/doi/irsa/10.26131/IRSA791) |
 :::
+
+(hats-catalog-details)=
+Merged Objects Deep Survey
+: `euclid_dr1_merged_objects_deep_survey` contains data from all of the individual Deep Survey catalogs and 1D combined spectra merged into a single HATS catalog with one row per object.
+
+SIR Combined Spectra v2
+: `euclid_dr1_sir_combined_spectra_v2` is a new version of the `euclid_dr1_sir_combined_spectra` catalog, with the same 309,078,775 spectra.
+  Version 1 remains available; we recommend version 2 for new work.
+  If you use `euclid_dr1_sir_combined_spectra`, we recommend switching to version 2.
+  Version 2 differs from version 1 in three ways:
+
+  - Two new columns, `access_url` and `hdu`, give the FITS file that each spectrum comes from and the HDU of its combined spectrum.
+    This is useful for finding the dither-extracted spectra, which are not in the HATS catalog, that were used to create the 1D combined spectra that are in the HATS catalog.
+  - The units of `signal` and `var` in the column metadata include the scale factors (`10**-16 erg/s/cm2/Angstrom` and `10**-32 erg2/s2/cm4/Angstrom2` respectively).
+  - Every column has a Unified Content Descriptor (UCD) in its metadata.
